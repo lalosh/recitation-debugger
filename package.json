@@ -24,7 +24,7 @@
     "@ngrx/effects": "^9.1.0",
     "@ngrx/store": "^9.1.0",
     "@ngrx/store-devtools": "^9.1.0",
-    "lodash": "^4.17.15",
+    "lodash": "^4.17.23",
     "lodash-es": "^4.17.15",
     "moment": "^2.25.1",
     "rxjs": "~6.5.4",
